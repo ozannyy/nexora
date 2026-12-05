@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | Görevlerim</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">NEXORA<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="gorevler.html" class="active">Görevler</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+
+            <a href="gorevler.html" class="nav-button">Görevlerim</a>
+        </nav>
+    </header>
+
+    <main class="tasks-page">
+
+        <section class="tasks-heading">
+            <span>GÖREV YÖNETİMİ</span>
+            <h1>Görevlerini yönet.</h1>
+            <p>Planlarını oluştur, tamamladığın işleri takip et.</p>
+        </section>
+
+        <section class="task-stats">
+
+            <div class="stat-card">
+                <span>Toplam Görev</span>
+                <strong id="totalTasks">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Tamamlanan</span>
+                <strong id="completedTasks">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Bekleyen</span>
+                <strong id="pendingTasks">0</strong>
+            </div>
+
+        </section>
+
+        <section class="task-panel">
+
+            <div class="task-panel-heading">
+                <div>
+                    <h2>Görev Listem</h2>
+                    <p>Yeni bir görev ekleyerek başla.</p>
+                </div>
+            </div>
+
+            <form id="taskForm" class="task-form">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Yeni görevini yaz..."
+                    maxlength="100"
+                    required
+                >
+
+                <button type="submit">+ Görev Ekle</button>
+
+            </form>
+
+            <p id="taskMessage" class="task-message"></p>
+
+            <div class="task-filters">
+
+                <button class="filter-btn active" data-filter="all">Tümü</button>
+                <button class="filter-btn" data-filter="pending">Bekleyen</button>
+                <button class="filter-btn" data-filter="completed">Tamamlanan</button>
+
+            </div>
+
+            <div id="taskList" class="task-list">
+
+                <div class="empty-state">
+                    <span>✦</span>
+                    <h3>Henüz görev yok</h3>
+                    <p>İlk görevini ekleyerek başlayabilirsin.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NEXORA. Tüm hakları saklıdır.</p>
+        <p>Planla. Organize Et. Başar.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

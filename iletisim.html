@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | İletişim</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">NEXORA<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="gorevler.html">Görevler</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="iletisim.html" class="active">İletişim</a></li>
+        </ul>
+
+        <a href="gorevler.html" class="nav-button">Başla →</a>
+    </nav>
+</header>
+
+<main class="contact-page">
+
+    <section class="contact-heading">
+        <span>BİZE ULAŞIN</span>
+        <h1>Bizimle iletişime geç.</h1>
+        <p>Görüşlerini, önerilerini ve sorularını bizimle paylaş.</p>
+    </section>
+
+    <section class="contact-container">
+
+        <div class="contact-info">
+            <h2>İletişim</h2>
+            <p>
+                NEXORA hakkında görüş ve önerilerin bizim için değerli.
+                Formu doldurarak mesajını iletebilirsin.
+            </p>
+
+            <div class="contact-detail">
+                <span>✉</span>
+                <div>
+                    <strong>E-posta</strong>
+                    <p>info@nexora.com</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span>◷</span>
+                <div>
+                    <strong>Yanıt Süresi</strong>
+                    <p>En kısa sürede</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span>◎</span>
+                <div>
+                    <strong>Destek</strong>
+                    <p>Görüş ve öneriler</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form-box">
+
+            <h2>Mesaj Gönder</h2>
+            <p>Bilgilerini doldurarak bize ulaşabilirsin.</p>
+
+           <form id="contactForm" novalidate>
+
+                <label for="contactName">Ad Soyad</label>
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Adınızı girin"
+                    required
+                >
+
+                <label for="contactEmail">E-posta</label>
+                <input
+                    type="email"
+                    id="contactEmail"
+                    placeholder="ornek@mail.com"
+                    required
+                >
+
+                <label for="contactSubject">Konu</label>
+                <input
+                    type="text"
+                    id="contactSubject"
+                    placeholder="Mesajınızın konusu"
+                    required
+                >
+
+                <label for="contactMessage">Mesajınız</label>
+                <textarea
+                    id="contactMessage"
+                    rows="5"
+                    placeholder="Mesajınızı buraya yazın..."
+                    required
+                ></textarea>
+
+                <button type="submit">Mesajı Gönder →</button>
+
+                <p id="contactFeedback" class="contact-feedback"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 NEXORA. Tüm hakları saklıdır.</p>
+    <p>Planla. Organize Et. Başar.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
